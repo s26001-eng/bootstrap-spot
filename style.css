@@ -1,6 +1,7 @@
+
 :root {
-  --main-color: #b91c1c;   /* 首里城の赤 */
-  --bg-color: #fff8f0;
+  --main-color: #087e9b;
+  --bg-color: #f0fbff;
   --text-color: #222222;
 }
 
@@ -23,18 +24,21 @@ body {
   text-align: center;
   padding: 24px 16px;
 }
+
 .site-header h1 {
   margin: 0;
-  font-size: clamp(1.5rem, 6vw, 2.2rem); /* 画面が狭いほど小さく */
+  font-size: clamp(1.5rem, 6vw, 2.2rem);
 }
+
 .site-header p {
   margin: 4px 0 0;
 }
 
-/* ★⑦ 穴埋め：ヘッダーに背景画像（images/cover.webp）を設定してみよう
-   ここは自分で書く！ ヒントは教科書 p.277（7-2「CSSで装飾しよう」） */
+/* ★⑦ ヘッダーに背景画像を設定 */
 .site-header {
-
+  background-image: url("images/cover.webp");
+  background-size: cover;
+  background-position: center;
 }
 
 .container {
@@ -54,30 +58,35 @@ h2 {
   border-collapse: collapse;
   margin-bottom: 16px;
 }
+
 .info th,
 .info td {
-  border-bottom: 1px solid #e5d5c5;
+  border-bottom: 1px solid #b8dce5;
   padding: 8px;
   text-align: left;
   vertical-align: top;
 }
+
 .info th {
   white-space: nowrap;
 }
 
 /* ===== 埋め込み（iframe）をレスポンシブにする ===== */
-/* ★⑧ width="600" のままだと、スマホで画面からはみ出す。幅は 100%、高さは比率で決める */
 .map iframe,
 .video iframe {
   display: block;
   width: 100%;
-  height: auto;
+  border: 0;
 }
+
 .map iframe {
   aspect-ratio: 4 / 3;
+  height: auto;
 }
+
 .video iframe {
   aspect-ratio: 16 / 9;
+  height: auto;
 }
 
 .note {
@@ -91,6 +100,7 @@ h2 {
   margin-top: 12px;
   font-weight: bold;
 }
+
 .contact input,
 .contact textarea {
   width: 100%;
@@ -99,6 +109,7 @@ h2 {
   border: 1px solid #cccccc;
   border-radius: 4px;
 }
+
 .contact button,
 .btn {
   display: inline-block;
@@ -112,6 +123,7 @@ h2 {
   cursor: pointer;
   text-decoration: none;
 }
+
 .mail {
   margin-top: 24px;
 }
@@ -123,9 +135,11 @@ h2 {
     gap: 4%;
     align-items: flex-start;
   }
+
   .info {
     width: 32%;
   }
+
   .map {
     width: 64%;
   }
