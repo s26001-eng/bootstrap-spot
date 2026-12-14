@@ -1,18 +1,38 @@
+
 <!DOCTYPE html>
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>送信ありがとうございました</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+    crossorigin="anonymous">
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-  <header class="site-header">
-    <h1>送信ありがとうございました</h1>
+  <header class="bg-main text-white text-center py-4">
+    <div class="container">
+      <h1 class="h2">送信ありがとうございました</h1>
+    </div>
   </header>
-  <main class="container">
-    <p>お問い合わせを受け付けました（練習用のページなので、本当には届きません）。</p>
-    <p><a href="./">トップにもどる</a></p>
+
+  <main class="container my-5 text-center">
+    <div class="card card-body shadow-sm">
+      <p class="mb-3">
+        お問い合わせを受け付けました。
+        練習用のページなので、本当には届きません。
+      </p>
+      <div>
+        <a href="./" class="btn btn-custom">トップにもどる</a>
+      </div>
+    </div>
   </main>
+
+  <footer class="bg-main text-white text-center py-3">
+    <small>&copy; 2026 わたしのおすすめスポット</small>
+  </footer>
 </body>
 </html>

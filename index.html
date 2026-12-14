@@ -7,55 +7,146 @@
   <title>わたしのおすすめスポット：沖縄美ら海水族館</title>
   <meta name="description" content="沖縄美ら海水族館を紹介します。地図・動画・お問い合わせフォームつき。">
 
-  <!-- ★⑥ OGP：SNS や LINE でシェアされた時のカード -->
   <meta property="og:title" content="わたしのおすすめスポット：沖縄美ら海水族館">
   <meta property="og:description" content="ジンベエザメやマンタが泳ぐ沖縄美ら海水族館を紹介します。">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://s26001-eng.github.io/ch07/">
-  <meta property="og:image" content="https://s26001-eng.github.io/ch07/images/ogp.jpg">
+  <meta property="og:url" content="https://s26001-eng.github.io/bootstrap-spot/">
+  <meta property="og:image" content="https://s26001-eng.github.io/bootstrap-spot/images/ogp.jpg">
   <meta property="og:site_name" content="わたしのおすすめスポット">
   <meta name="twitter:card" content="summary_large_image">
 
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+    crossorigin="anonymous">
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-  <!-- ★① スポットの名前を変更 -->
-  <header class="site-header">
-    <h1>わたしのおすすめスポット</h1>
-    <p>沖縄美ら海水族館（本部町）</p>
+
+  <nav class="navbar navbar-expand-md navbar-dark bg-main sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">わたしのおすすめスポット</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+        data-bs-target="#menu" aria-controls="menu" aria-expanded="false"
+        aria-label="メニューを開く">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">どんな場所？</a></li>
+          <li class="nav-item"><a class="nav-link" href="#map">場所と地図</a></li>
+          <li class="nav-item"><a class="nav-link" href="#video">動画</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">お問い合わせ</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero text-white text-center py-5">
+    <div class="container py-5">
+      <h1 class="display-5 fw-bold">沖縄美ら海水族館</h1>
+      <p class="lead mb-4">沖縄県本部町にある人気の水族館</p>
+      <a class="btn btn-custom btn-lg" href="#map">場所を見る</a>
+    </div>
   </header>
 
-  <main class="container">
-    <section>
-      <h2>どんな場所？</h2>
-      <p>沖縄美ら海水族館は、沖縄県本部町にある人気の水族館です。大きな水槽「黒潮の海」では、ジンベエザメやマンタが泳ぐ姿を見ることができます。ほかにも色鮮やかな熱帯魚やサンゴなど、沖縄の美しい海の生き物たちを楽しめるおすすめの場所です。</p>
-    </section>
+  <main class="container my-5">
 
-    <section>
-      <h2>場所と地図</h2>
-      <!-- PC では「表」と「地図」が横並び、スマホでは縦並び（CSS の @media） -->
-      <div class="location">
-        <table class="info">
-          <tr><th>住所</th><td>沖縄県国頭郡本部町石川424</td></tr>
-          <tr><th>アクセス</th><td>那覇空港から車で約2時間</td></tr>
-          <tr><th>営業時間</th><td><a href="https://churaumi.okinawa/">公式サイト</a>で確認</td></tr>
-        </table>
+    <section id="about" class="mb-5">
+      <h2 class="h3 section-title mb-3">どんな場所？</h2>
+      <p>
+        沖縄美ら海水族館は、沖縄県本部町にある人気の水族館です。
+        大きな水槽「黒潮の海」では、ジンベエザメやマンタが泳ぐ姿を見ることができます。
+        ほかにも色鮮やかな熱帯魚やサンゴなど、沖縄の美しい海の生き物たちを
+        楽しめるおすすめの場所です。
+      </p>
 
-        <!-- ★② Google マップ -->
-        <div class="map">
-          <iframe src="https://www.google.com/maps?q=沖縄美ら海水族館&output=embed" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" title="沖縄美ら海水族館の地図"></iframe>
+      <div class="row g-4 mt-1">
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <span class="badge badge-custom mb-2">見どころ 1</span>
+              <h3 class="card-title h5">黒潮の海</h3>
+              <p class="card-text">
+                大きな水槽で、たくさんの海の生き物たちが泳ぐ姿を見ることができます。
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <span class="badge badge-custom mb-2">見どころ 2</span>
+              <h3 class="card-title h5">ジンベエザメとマンタ</h3>
+              <p class="card-text">
+                黒潮の海では、ジンベエザメやマンタが泳ぐ姿を楽しめます。
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <span class="badge badge-custom mb-2">見どころ 3</span>
+              <h3 class="card-title h5">熱帯魚とサンゴ</h3>
+              <p class="card-text">
+                色鮮やかな熱帯魚やサンゴなど、沖縄の美しい海の生き物たちを見ることができます。
+              </p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section>
-      <h2>動画で見る</h2>
+    <section id="map" class="mb-5">
+      <h2 class="h3 section-title mb-3">場所と地図</h2>
 
-      <div class="video">
-        <iframe width="560" height="315"
+      <div class="row g-4">
+        <div class="col-md-4">
+          <table class="table">
+            <tbody>
+              <tr>
+                <th scope="row" class="text-nowrap">住所</th>
+                <td>沖縄県国頭郡本部町石川424</td>
+              </tr>
+              <tr>
+                <th scope="row" class="text-nowrap">アクセス</th>
+                <td>那覇空港から車で約2時間</td>
+              </tr>
+              <tr>
+                <th scope="row" class="text-nowrap">営業時間</th>
+                <td><a href="https://churaumi.okinawa/">公式サイト</a>で確認</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="col-md-8">
+          <div class="ratio ratio-4x3 rounded overflow-hidden shadow-sm">
+            <iframe
+              src="https://www.google.com/maps?q=沖縄美ら海水族館&output=embed"
+              style="border:0;"
+              allowfullscreen
+              loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin"
+              title="沖縄美ら海水族館の地図">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="video" class="mb-5">
+      <h2 class="h3 section-title mb-3">動画で見る</h2>
+
+      <div class="ratio ratio-16x9 rounded overflow-hidden shadow-sm">
+        <iframe
           src="https://www.youtube.com/embed/RG2ej7Ox4T8?si=zfaJNIP1Wivrkb19"
-          title="YouTube video player"
-          frameborder="0"
+          title="沖縄美ら海水族館の動画"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
           referrerpolicy="strict-origin-when-cross-origin"
           allowfullscreen>
@@ -63,29 +154,47 @@
       </div>
     </section>
 
-    <section>
-      <h2>お問い合わせ</h2>
-      <!-- ★④ 03-form で作ったフォームを持ってきてOK -->
-      <form class="contact" action="thanks.html" method="get">
-        <label for="name">お名前</label>
-        <input type="text" id="name" name="name" required>
+    <section id="contact" class="mb-5">
+      <h2 class="h3 section-title mb-3">お問い合わせ</h2>
 
-        <label for="email">メールアドレス</label>
-        <input type="email" id="email" name="email" required>
+      <form class="card card-body shadow-sm" action="thanks.html" method="get">
+        <div class="mb-3">
+          <label for="name" class="form-label">お名前</label>
+          <input type="text" class="form-control" id="name" name="name" required>
+        </div>
 
-        <label for="message">メッセージ</label>
-        <textarea id="message" name="message" rows="5"></textarea>
+        <div class="mb-3">
+          <label for="email" class="form-label">メールアドレス</label>
+          <input type="email" class="form-control" id="email" name="email" required>
+        </div>
 
-        <button type="submit">送信する</button>
+        <div class="mb-3">
+          <label for="message" class="form-label">メッセージ</label>
+          <textarea class="form-control" id="message" name="message" rows="5"></textarea>
+        </div>
+
+        <div class="d-flex flex-wrap gap-2">
+          <button type="submit" class="btn btn-custom px-4">送信する</button>
+          <a class="btn btn-outline-secondary"
+            href="mailto:info@example.com?subject=おすすめスポットについて">
+            メールで問い合わせる
+          </a>
+        </div>
+
+        <p class="form-text mt-3 mb-0">
+          練習用のページなので、フォームから送信しても実際には届きません。
+        </p>
       </form>
-
-      <!-- ★⑤ mailto -->
-      <p class="mail">メールでも受け付けています：<a class="btn" href="mailto:info@example.com?subject=おすすめスポットについて">メールで問い合わせる</a></p>
     </section>
+
   </main>
 
-  <footer class="site-footer">
+  <footer class="bg-main text-white text-center py-3">
     <small>&copy; 2026 わたしのおすすめスポット ／ 画像：ChatGPT で生成</small>
   </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IE0hGzo9y5Bp9mYanr8Bu"
+    crossorigin="anonymous"></script>
 </body>
 </html>
